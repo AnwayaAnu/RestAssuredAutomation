@@ -61,6 +61,7 @@ public class UserTest
 		response.then().log().all();
 		
 		Assert.assertEquals(response.getStatusCode(), 200);
+		Assert.assertEquals(response.jsonPath().getInt("id"))
 	}
 	
 	@Test(priority=4)
